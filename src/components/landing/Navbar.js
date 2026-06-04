@@ -41,7 +41,7 @@ export default function Navbar() {
         >
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 relative z-10 group pl-2">
-          <Image src="/logo.png" alt="Logo" width={150} height={50} className="scale-110" /> 
+          <Image src="/logo_test.png" alt="Logo" width={150} height={50} className="scale-110" /> 
           </Link>
 
           {/* Desktop Links - Centered */}

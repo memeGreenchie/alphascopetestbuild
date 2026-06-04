@@ -30,7 +30,7 @@ export default function Footer() {
           {/* Brand & Socials */}
           <div className="max-w-sm">
             <Link href="/" className="flex items-center gap-3 mb-6 group inline-flex">
-            <Image src="/logo.png" alt="Logo" width={150} height={50} className="scale-110 pl-3" /> 
+            <Image src="/logo_test.png" alt="Logo" width={150} height={50} className="scale-110 pl-3" /> 
             </Link>
             <p className="text-[#888] text-sm leading-relaxed mb-8">
               The premier AI-powered crypto research platform. Discover early-stage tokens, analyze smart wallets, and unlock hidden market opportunities before the crowd.
